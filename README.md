@@ -25,9 +25,9 @@ minutes. This is the problem a control system has to solve.
 
 **2. PD control** (`step2_pd_control.py`)
 Adds a proportional-derivative controller and a reaction-wheel torque limit of
-0.02 N·m. The same initial state now settles to zero in about six seconds, with
-a small overshoot. The torque plot shows the wheel saturating at the start and
-then backing off as the error shrinks.
+0.02 N·m. The same initial state now comes inside 0.5 deg at 1.5 s, overshoots
+to about 1.5 deg, then settles to zero. The torque plot shows the wheel
+saturating at the start and then backing off as the error shrinks.
 
 
 **3. Gyro bias and noise** (`step3_gyro_noise.py`)
